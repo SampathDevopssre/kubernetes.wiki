@@ -46,3 +46,9 @@ Kubernetes Deployment — declare two application replicas.
 Pods and container runtime — run the application containers.
 Kubernetes Service — provide a stable internal endpoint.
 kubectl — inspect, deploy, and troubleshoot the application.
+
+Example:
+I created a simple Python web application and containerized it using Docker. I wrote a Dockerfile, built the Docker image, tested it locally, and pushed it to Docker Hub.
+Then I created a Kubernetes Deployment with two replicas and a Service to provide stable access to the application.
+Kubernetes pulled the image and started the application in Pods. I verified the deployment using kubectl and tested self-healing by deleting a Pod and observing Kubernetes create a replacement.
+This project helped me understand the complete flow from application code to a running application in Kubernetes.
